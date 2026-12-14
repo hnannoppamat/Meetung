@@ -1,0 +1,6 @@
+{
+  "name": "มีตังค์ (MeeTung)",
+  "description": "ผู้ช่วยบัญชีมืออาชีพ สำหรับมือใหม่จดบัญชี แยกบัญชีร้านค้า-ส่วนตัว พูดบันทึก สแกนบิล และวางแผนการเงินด้วย AI",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
